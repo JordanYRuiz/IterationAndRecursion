@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36301.6 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "IterationAndRecursion", "IterationAndRecursion.pyproj", "{66DD3B36-0621-4092-AC12-71CB764F463E}"
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "IterationAndRecursion", "IterationAndRecursion.pyproj", "{B1782CBB-B52B-4C63-B162-CD53D56D6248}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,13 +11,13 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{66DD3B36-0621-4092-AC12-71CB764F463E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{66DD3B36-0621-4092-AC12-71CB764F463E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1782CBB-B52B-4C63-B162-CD53D56D6248}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1782CBB-B52B-4C63-B162-CD53D56D6248}.Release|Any CPU.ActiveCfg = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {1D01C90C-E7B3-4076-B86B-556EBF4B553C}
+		SolutionGuid = {8094FD1E-B3BF-4698-818A-2C38B6A3C697}
 	EndGlobalSection
 EndGlobal
